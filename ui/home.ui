@@ -1,0 +1,741 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1019</width>
+    <height>823</height>
+   </rect>
+  </property>
+  <property name="font">
+   <font>
+    <weight>75</weight>
+    <bold>true</bold>
+   </font>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QStackedWidget" name="stackedWidget">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>-20</y>
+      <width>1111</width>
+      <height>641</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color: rgba(253, 176, 187);</string>
+    </property>
+    <property name="currentIndex">
+     <number>0</number>
+    </property>
+    <widget class="QWidget" name="page_home">
+     <widget class="QLabel" name="label_4">
+      <property name="geometry">
+       <rect>
+        <x>-10</x>
+        <y>20</y>
+        <width>1121</width>
+        <height>621</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string/>
+      </property>
+      <property name="pixmap">
+       <pixmap>../image/taoanhdep_mo_rong_anh_75363 lớn.png</pixmap>
+      </property>
+      <property name="scaledContents">
+       <bool>true</bool>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="startButton">
+      <property name="geometry">
+       <rect>
+        <x>500</x>
+        <y>560</y>
+        <width>113</width>
+        <height>32</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">
+
+QPushButton {
+    background-color:rgba(255, 182, 193, 0.9) ;
+    color: rgb(255, 245, 235);
+    border-radius: 15px;
+    padding: 5px;
+}
+
+QPushButton:pressed {
+    background-color: rgb(240, 140, 160); ;
+    border-style: inset;
+}</string>
+      </property>
+      <property name="text">
+       <string>Start</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="pauseButton">
+      <property name="geometry">
+       <rect>
+        <x>100</x>
+        <y>380</y>
+        <width>113</width>
+        <height>32</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">
+
+QPushButton {
+    background-color:rgba(255, 182, 193, 0.9) ;
+    color: rgb(255, 245, 235);
+    border-radius: 15px;
+    padding: 5px;
+}
+
+QPushButton:pressed {
+    background-color: rgb(240, 140, 160); ;
+    border-style: inset;
+}</string>
+      </property>
+      <property name="text">
+       <string>Pause</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="pushReset">
+      <property name="geometry">
+       <rect>
+        <x>770</x>
+        <y>380</y>
+        <width>113</width>
+        <height>32</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">
+
+QPushButton {
+    background-color:rgba(255, 182, 193, 0.9) ;
+    color: rgb(255, 245, 235);
+    border-radius: 15px;
+    padding: 5px;
+}
+
+QPushButton:pressed {
+    background-color: rgb(240, 140, 160); ;
+    border-style: inset;
+}</string>
+      </property>
+      <property name="text">
+       <string>Reset</string>
+      </property>
+     </widget>
+     <widget class="QWidget" name="horizontalLayoutWidget_2">
+      <property name="geometry">
+       <rect>
+        <x>430</x>
+        <y>120</y>
+        <width>258</width>
+        <height>80</height>
+       </rect>
+      </property>
+      <layout class="QHBoxLayout" name="horizontalLayout_3">
+       <item>
+        <widget class="QLabel" name="h">
+         <property name="font">
+          <font>
+           <family>DS-Digital</family>
+           <pointsize>48</pointsize>
+           <weight>75</weight>
+           <italic>true</italic>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">background-color: none;
+color: rgb(26, 26, 26);</string>
+         </property>
+         <property name="text">
+          <string>00</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="h_2">
+         <property name="font">
+          <font>
+           <family>DS-Digital</family>
+           <pointsize>48</pointsize>
+           <weight>75</weight>
+           <italic>false</italic>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">background-color: none;
+color: rgb(26, 26, 26);</string>
+         </property>
+         <property name="text">
+          <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:48pt; font-weight:600;&quot;&gt;:&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="m">
+         <property name="font">
+          <font>
+           <family>DS-Digital</family>
+           <pointsize>48</pointsize>
+           <weight>75</weight>
+           <italic>true</italic>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">background-color: none;
+color: rgb(12, 12, 12);</string>
+         </property>
+         <property name="text">
+          <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:48pt; font-weight:600;&quot;&gt;00&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="h_3">
+         <property name="font">
+          <font>
+           <family>DS-Digital</family>
+           <pointsize>48</pointsize>
+           <weight>75</weight>
+           <italic>false</italic>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">background-color: none;
+color: rgb(26, 26, 26);</string>
+         </property>
+         <property name="text">
+          <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:48pt; font-weight:600;&quot;&gt;:&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="s">
+         <property name="font">
+          <font>
+           <family>DS-Digital</family>
+           <pointsize>48</pointsize>
+           <weight>75</weight>
+           <italic>true</italic>
+           <bold>true</bold>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">background-color: none;
+color: rgb(17, 17, 17);</string>
+         </property>
+         <property name="text">
+          <string>00</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QPushButton" name="startButton_2">
+      <property name="geometry">
+       <rect>
+        <x>370</x>
+        <y>560</y>
+        <width>113</width>
+        <height>32</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">
+
+QPushButton {
+    background-color:rgba(255, 182, 193, 0.9) ;
+    color: rgb(255, 245, 235);
+    border-radius: 15px;
+    padding: 5px;
+}
+
+QPushButton:pressed {
+    background-color: rgb(240, 140, 160); ;
+    border-style: inset;
+}</string>
+      </property>
+      <property name="text">
+       <string>Tắt nhạc nền</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="startButton_3">
+      <property name="geometry">
+       <rect>
+        <x>630</x>
+        <y>560</y>
+        <width>113</width>
+        <height>32</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">
+
+QPushButton {
+    background-color:rgba(255, 182, 193, 0.9) ;
+    color: rgb(255, 245, 235);
+    border-radius: 15px;
+    padding: 5px;
+}
+
+QPushButton:pressed {
+    background-color: rgb(240, 140, 160); ;
+    border-style: inset;
+}</string>
+      </property>
+      <property name="text">
+       <string>Bật nhạc nền</string>
+      </property>
+     </widget>
+    </widget>
+    <widget class="QWidget" name="page_SR">
+     <widget class="QLabel" name="label_3">
+      <property name="geometry">
+       <rect>
+        <x>-10</x>
+        <y>20</y>
+        <width>1121</width>
+        <height>621</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string/>
+      </property>
+      <property name="pixmap">
+       <pixmap>../image/taoanhdep_mo_rong_anh_75363 lớn.png</pixmap>
+      </property>
+      <property name="scaledContents">
+       <bool>true</bool>
+      </property>
+     </widget>
+     <widget class="QLineEdit" name="SR">
+      <property name="geometry">
+       <rect>
+        <x>230</x>
+        <y>120</y>
+        <width>661</width>
+        <height>61</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">
+QLineEdit {
+background-color:rgba(255, 255, 255, 0.8);
+    color: rgb(0, 0, 0);
+    border-radius: 15px;
+    padding: 5px;
+}
+
+QLineEdit:pressed {
+	background-color:rgba(255, 255, 257, 0.7);
+    border-style: inset;
+}</string>
+      </property>
+      <property name="placeholderText">
+       <string>  Tìm nhạc nghe tăng khả năng học tập của bạn</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="btnSR">
+      <property name="geometry">
+       <rect>
+        <x>790</x>
+        <y>130</y>
+        <width>81</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QPushButton {
+	background-color:rgba(255, 255, 255, 1);
+    color: rgb(255, 245, 235);
+    border-radius: 15px;
+    padding: 5px;
+}
+
+
+QPushButton:pressed {
+	background-color:rgba(200, 200, 200, 1);
+    border-style: inset;
+}</string>
+      </property>
+      <property name="text">
+       <string/>
+      </property>
+      <property name="icon">
+       <iconset>
+        <normaloff>../image/search_24dp_000000_FILL0_wght400_GRAD0_opsz24.png</normaloff>../image/search_24dp_000000_FILL0_wght400_GRAD0_opsz24.png</iconset>
+      </property>
+      <property name="iconSize">
+       <size>
+        <width>30</width>
+        <height>30</height>
+       </size>
+      </property>
+     </widget>
+     <widget class="QLineEdit" name="txtSRR">
+      <property name="geometry">
+       <rect>
+        <x>230</x>
+        <y>500</y>
+        <width>661</width>
+        <height>61</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">
+QLineEdit {
+background-color:rgba(255, 255, 255, 0.8);
+    color: rgb(0, 0, 0);
+    border-radius: 15px;
+    padding: 5px;
+}
+
+QLineEdit:pressed {
+	background-color:rgba(255, 255, 257, 0.7);
+    border-style: inset;
+}</string>
+      </property>
+      <property name="placeholderText">
+       <string>  Tìm thông tin bạn cần</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="btnSR_2">
+      <property name="geometry">
+       <rect>
+        <x>800</x>
+        <y>510</y>
+        <width>81</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QPushButton {
+	background-color:rgba(255, 255, 255, 1);
+    color: rgb(255, 245, 235);
+    border-radius: 15px;
+    padding: 5px;
+}
+
+
+QPushButton:pressed {
+	background-color:rgba(200, 200, 200, 1);
+    border-style: inset;
+}</string>
+      </property>
+      <property name="text">
+       <string/>
+      </property>
+      <property name="icon">
+       <iconset>
+        <normaloff>../image/search_24dp_000000_FILL0_wght400_GRAD0_opsz24.png</normaloff>../image/search_24dp_000000_FILL0_wght400_GRAD0_opsz24.png</iconset>
+      </property>
+      <property name="iconSize">
+       <size>
+        <width>30</width>
+        <height>30</height>
+       </size>
+      </property>
+     </widget>
+    </widget>
+    <widget class="QWidget" name="page_movie">
+     <widget class="QLabel" name="label_2">
+      <property name="geometry">
+       <rect>
+        <x>-10</x>
+        <y>20</y>
+        <width>1121</width>
+        <height>621</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string/>
+      </property>
+      <property name="pixmap">
+       <pixmap>../image/taoanhdep_mo_rong_anh_75363 lớn.png</pixmap>
+      </property>
+      <property name="scaledContents">
+       <bool>true</bool>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="btnApplyTime">
+      <property name="geometry">
+       <rect>
+        <x>410</x>
+        <y>490</y>
+        <width>271</width>
+        <height>51</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">
+
+QPushButton {
+    background-color:rgba(255, 182, 193, 0.9) ;
+    color: rgb(255, 245, 235);
+    border-radius: 15px;
+    padding: 5px;
+}
+
+QPushButton:pressed {
+    background-color: rgb(240, 140, 160); ;
+    border-style: inset;
+}</string>
+      </property>
+      <property name="text">
+       <string>Xác nhận thời gian theo phương án</string>
+      </property>
+     </widget>
+     <widget class="QComboBox" name="comboBoxTime">
+      <property name="geometry">
+       <rect>
+        <x>270</x>
+        <y>160</y>
+        <width>561</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background-color:rgba(255, 255, 255, 0.7);
+border-radius: 15px;
+color:rgb(0, 0, 0);
+border: rgba(201, 173, 167);
+QLineEdit {
+    color: gray;  /* Màu chữ khi nhập */
+}
+</string>
+      </property>
+     </widget>
+    </widget>
+    <widget class="QWidget" name="page_thongbao">
+     <widget class="QLabel" name="label">
+      <property name="geometry">
+       <rect>
+        <x>-10</x>
+        <y>20</y>
+        <width>1121</width>
+        <height>621</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string/>
+      </property>
+      <property name="pixmap">
+       <pixmap>../image/taoanhdep_mo_rong_anh_75363 lớn.png</pixmap>
+      </property>
+      <property name="scaledContents">
+       <bool>true</bool>
+      </property>
+     </widget>
+     <widget class="QComboBox" name="comboBoxStudy">
+      <property name="geometry">
+       <rect>
+        <x>220</x>
+        <y>170</y>
+        <width>651</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background-color:rgba(255, 255, 255, 0.7);
+border-radius: 15px;
+color:rgb(0, 0, 0);
+border: rgba(201, 173, 167);
+QLineEdit {
+    color: gray;  /* Màu chữ khi nhập */
+}
+</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_6">
+      <property name="geometry">
+       <rect>
+        <x>210</x>
+        <y>140</y>
+        <width>201</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background-color: none;
+color: rgb(26, 26, 26);</string>
+      </property>
+      <property name="text">
+       <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;center&quot;&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Chọn cách bạn muốn học&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+      </property>
+     </widget>
+    </widget>
+   </widget>
+   <widget class="QWidget" name="horizontalLayoutWidget">
+    <property name="geometry">
+     <rect>
+      <x>-10</x>
+      <y>0</y>
+      <width>1111</width>
+      <height>81</height>
+     </rect>
+    </property>
+    <layout class="QHBoxLayout" name="horizontalLayout" stretch="10,10,10,0,0,20">
+     <property name="spacing">
+      <number>134</number>
+     </property>
+     <property name="topMargin">
+      <number>21</number>
+     </property>
+     <item>
+      <widget class="QPushButton" name="btnNavHome">
+       <property name="styleSheet">
+        <string notr="true">border:none</string>
+       </property>
+       <property name="text">
+        <string/>
+       </property>
+       <property name="icon">
+        <iconset>
+         <normaloff>../image/home_24dp_000000_FILL0_wght400_GRAD0_opsz24.png</normaloff>../image/home_24dp_000000_FILL0_wght400_GRAD0_opsz24.png</iconset>
+       </property>
+       <property name="iconSize">
+        <size>
+         <width>40</width>
+         <height>40</height>
+        </size>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btnNavSr">
+       <property name="styleSheet">
+        <string notr="true">border:none</string>
+       </property>
+       <property name="text">
+        <string/>
+       </property>
+       <property name="icon">
+        <iconset>
+         <normaloff>../image/search_24dp_000000_FILL0_wght400_GRAD0_opsz24.png</normaloff>../image/search_24dp_000000_FILL0_wght400_GRAD0_opsz24.png</iconset>
+       </property>
+       <property name="iconSize">
+        <size>
+         <width>40</width>
+         <height>40</height>
+        </size>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btnNavHow">
+       <property name="styleSheet">
+        <string notr="true">border:none</string>
+       </property>
+       <property name="text">
+        <string/>
+       </property>
+       <property name="icon">
+        <iconset>
+         <normaloff>../image/live_help_24dp_000000_FILL0_wght400_GRAD0_opsz24.png</normaloff>../image/live_help_24dp_000000_FILL0_wght400_GRAD0_opsz24.png</iconset>
+       </property>
+       <property name="iconSize">
+        <size>
+         <width>40</width>
+         <height>40</height>
+        </size>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btnNavSetting">
+       <property name="styleSheet">
+        <string notr="true">border:none</string>
+       </property>
+       <property name="text">
+        <string/>
+       </property>
+       <property name="icon">
+        <iconset>
+         <normaloff>../image/settings_24dp_000000_FILL0_wght400_GRAD0_opsz24.png</normaloff>../image/settings_24dp_000000_FILL0_wght400_GRAD0_opsz24.png</iconset>
+       </property>
+       <property name="iconSize">
+        <size>
+         <width>40</width>
+         <height>40</height>
+        </size>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <spacer name="horizontalSpacer">
+       <property name="orientation">
+        <enum>Qt::Horizontal</enum>
+       </property>
+       <property name="sizeHint" stdset="0">
+        <size>
+         <width>40</width>
+         <height>20</height>
+        </size>
+       </property>
+      </spacer>
+     </item>
+     <item>
+      <widget class="QPushButton" name="btnLogout">
+       <property name="styleSheet">
+        <string notr="true">border:none;
+background-color: none</string>
+       </property>
+       <property name="text">
+        <string/>
+       </property>
+       <property name="icon">
+        <iconset>
+         <normaloff>../image/logout_24dp_000000_FILL0_wght400_GRAD0_opsz24.png</normaloff>../image/logout_24dp_000000_FILL0_wght400_GRAD0_opsz24.png</iconset>
+       </property>
+       <property name="iconSize">
+        <size>
+         <width>40</width>
+         <height>40</height>
+        </size>
+       </property>
+      </widget>
+     </item>
+    </layout>
+    <zorder>btnNavSr</zorder>
+    <zorder>btnNavHome</zorder>
+    <zorder>btnNavSetting</zorder>
+    <zorder>btnNavHow</zorder>
+    <zorder>horizontalSpacer</zorder>
+    <zorder>btnLogout</zorder>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1019</width>
+     <height>24</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
